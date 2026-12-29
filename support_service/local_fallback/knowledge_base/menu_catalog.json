@@ -1,0 +1,709 @@
+{
+  "catalog_version": "1.2",
+  "reference_application": {
+    "stage": "Stage578",
+    "version": "0.17.323",
+    "archive": "RasmeKasebi_0.17.323_Stage578_Integrated_CleanFullSource_NoDatabase_NoSecrets.zip"
+  },
+  "customer_visible_only_if_status": "approved_or_explicitly_version_cautioned",
+  "categories": [
+    {
+      "category": "صفحه اصلی",
+      "articles": [
+        {
+          "id": "001-01",
+          "title": "صفحه اصلی و داشبورد",
+          "source_description": "خلاصه مدیریتی فروش، موجودی، محموله‌ها، مطالبات و بدهی‌ها بر اساس داده‌های ثبت‌شده.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "reference_version": "0.17.323",
+          "content_file": "articles/001-01_dashboard.txt",
+          "target_page": "داشبورد"
+        }
+      ]
+    },
+    {
+      "category": "اطلاعات پایه",
+      "articles": [
+        {
+          "id": "002-01",
+          "title": "مشخصات بنگاه",
+          "source_description": "مشخصات و هویت تجاری، اطلاعات مؤدی، راه‌های تماس، نشانی و لوگوی اختصاصی بنگاه.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/002-01_business_profile.txt",
+          "reference_version": "0.17.323",
+          "target_page": "مشخصات بنگاه"
+        },
+        {
+          "id": "002-02",
+          "title": "صندوق‌ها و حساب‌های بانکی",
+          "source_description": "انتخاب واحد پول پایه و تعریف صندوق‌های نقدی و حساب‌های بانکی همراه با مانده افتتاحیه.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/002-02_cash_bank_setup.txt",
+          "reference_version": "0.17.323",
+          "target_page": "صندوق‌ها و حساب‌های بانکی"
+        },
+        {
+          "id": "002-03",
+          "title": "اشخاص و طرف‌حساب‌ها",
+          "source_description": "ثبت اشخاص و شرکت‌ها، تعیین نقش مشتری یا تأمین‌کننده یا صاحب بار یا واسطه‌گر و مدیریت سوابق.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/002-03_parties.txt",
+          "reference_version": "0.17.323",
+          "target_page": "اشخاص و طرف‌حساب‌ها"
+        },
+        {
+          "id": "002-04",
+          "title": "گروه کالاها",
+          "source_description": "تعریف گروه و زیرگروه کالاها و مدیریت وضعیت گروه‌ها.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/002-04_product_groups.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گروه کالاها"
+        },
+        {
+          "id": "002-05",
+          "title": "مدیریت کالاها",
+          "source_description": "ثبت کالا، انتخاب واحد پایه، واحدهای خرید و فروش و بسته‌بندی‌های هر کالا.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/002-05_products.txt",
+          "reference_version": "0.17.323",
+          "target_page": "مدیریت کالاها"
+        },
+        {
+          "id": "002-06",
+          "title": "واحدهای اندازه‌گیری",
+          "source_description": "تعریف واحدهای وزن، تعداد، حجم، طول و واحدهای سفارشی با دقت اعشار و ضریب تبدیل.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/002-06_units.txt",
+          "reference_version": "0.17.323",
+          "target_page": "واحدهای اندازه‌گیری"
+        },
+        {
+          "id": "002-07",
+          "title": "انبارها",
+          "source_description": "تعریف انبار و مدیریت نام، کد خودکار، نشانی و وضعیت آن.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/002-07_warehouses.txt",
+          "reference_version": "0.17.323",
+          "target_page": "انبارها"
+        },
+        {
+          "id": "002-08",
+          "title": "استعلامات آنلاین",
+          "source_description": "سه گروه احراز هویت و تطبیق اطلاعات، استعلامات چک و استعلامات بانکی و اعتبارسنجی. نمایش منو به معنی فعال بودن API نیست؛ اجرای زنده پس از تکمیل درگاه مرکزی و تأیید مسیرهای رسمی انجام می‌شود.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/002-08_inquiries.txt",
+          "reference_version": "0.17.323",
+          "target_page": "استعلامات آنلاین"
+        }
+      ]
+    },
+    {
+      "category": "محموله‌ها",
+      "articles": [
+        {
+          "id": "003-01",
+          "title": "ثبت محموله جدید",
+          "source_description": "",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/003-01_consignment_new.txt",
+          "reference_version": "0.17.323",
+          "target_page": "ثبت محموله جدید"
+        },
+        {
+          "id": "003-02",
+          "title": "فهرست محموله‌ها",
+          "source_description": "",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/003-02_consignment_list.txt",
+          "reference_version": "0.17.323",
+          "target_page": "فهرست محموله‌ها"
+        },
+        {
+          "id": "003-03",
+          "title": "ثبت و فهرست عودت بار",
+          "source_description": "",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/003-03_consignment_return.txt",
+          "reference_version": "0.17.323",
+          "target_page": "ثبت و فهرست عودت بار"
+        }
+      ]
+    },
+    {
+      "category": "خرید",
+      "articles": [
+        {
+          "id": "004-01",
+          "title": "فاکتور خرید",
+          "source_description": "ثبت فاکتور خرید قطعی و پیش‌نویس؛ خرید متعلق به فروشگاه است و پس از قطعی‌سازی به‌عنوان منبع مستقل وارد موجودی می‌شود.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/004-01_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "فاکتور خرید"
+        },
+        {
+          "id": "004-02",
+          "title": "برگشت از خرید",
+          "source_description": "ثبت برگشت کالا به فروشنده و اصلاح موجودی خرید، حساب تأمین‌کننده و اعتبار مالیاتی خرید.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/004-02_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "برگشت از خرید"
+        },
+        {
+          "id": "004-03",
+          "title": "فهرست خریدها",
+          "source_description": "جست‌وجو و پیگیری فاکتورهای خرید، وضعیت قطعی‌سازی و ثبت در موجودی؛ همراه با چاپ و اکسل.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/004-03_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "فهرست خریدها"
+        }
+      ]
+    },
+    {
+      "category": "فروش",
+      "articles": [
+        {
+          "id": "005-01",
+          "title": "فاکتور فروش",
+          "source_description": "ثبت فروش با بسته‌بندی دلخواه، قیمت هر بسته، وزن خالص و تخصیص به چند صاحب بار/علامت بار.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/005-01_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "فاکتور فروش"
+        },
+        {
+          "id": "005-02",
+          "title": "ارسال نمونه کالا",
+          "source_description": "ثبت ارسال نمونه بدون مبلغ و مالیات؛ مقدار نمونه از محموله یا منبع موجودی انتخاب‌شده کسر می‌شود و سابقه‌اش در ریزحساب مشتری و صاحب جنس باقی می‌ماند.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/005-02_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "ارسال نمونه کالا"
+        },
+        {
+          "id": "005-03",
+          "title": "پیش‌فاکتور فروش",
+          "source_description": "ثبت پیشنهاد فروش؛ بدون کسر موجودی یا ایجاد طلب قطعی و قابل تبدیل به فاکتور فروش.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/005-03_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "پیش‌فاکتور فروش"
+        },
+        {
+          "id": "005-04",
+          "title": "برگشت از فروش",
+          "source_description": "ثبت برگشت کامل یا جزئی بر اساس فاکتور اصلی، تعیین وضعیت کالا و اصلاح حساب خریدار و مالیات.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/005-04_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "برگشت از فروش"
+        },
+        {
+          "id": "005-05",
+          "title": "فهرست فاکتورهای فروش",
+          "source_description": "جست‌وجو و مشاهده فاکتورهای فروش؛ جست‌وجو و مشاهده فاکتورهای فروش، وضعیت قطعی‌سازی، چاپ و بررسی گردش هر فاکتور.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/005-05_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "فهرست فروش‌ها"
+        },
+        {
+          "id": "005-06",
+          "title": "حواله‌های تحویل",
+          "source_description": "ثبت و مشاهده رسید تحویل کالا به مشتری؛ ثبت و مشاهده حواله تحویل کالا به خریدار بر اساس فاکتور فروش قطعی؛ شامل تحویل جزئی یا کامل.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/005-06_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "حواله تحویل"
+        },
+        {
+          "id": "005-07",
+          "title": "پیگیری وضعیت تحویل کالا",
+          "source_description": "پیگیری وضعیت تحویل فاکتورهای قطعی فروش؛ شامل تحویل‌نشده، تحویل بخشی و تحویل کامل، همراه با امکان صدور حواله برای فاکتور انتخابی.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/005-07_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "پیگیری وضعیت تحویل کالا"
+        }
+      ]
+    },
+    {
+      "category": "امور مالی",
+      "articles": [
+        {
+          "id": "006-01",
+          "title": "دریافت",
+          "source_description": "ثبت دریافت ترکیبی از طرف حساب؛ امکان تفکیک مبلغ بین نقد موجود در صندوق، واریز به حساب بانکی و چک جدید یا چک ثبت‌شده قبلی.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-01_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "دریافت"
+        },
+        {
+          "id": "006-02",
+          "title": "پرداخت",
+          "source_description": "ثبت پرداخت ترکیبی به طرف حساب؛ امکان تفکیک مبلغ بین نقد صندوق، انتقال بانکی و چک پرداختی یا واگذاری چک دریافتی ثبت‌شده.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-02_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "پرداخت"
+        },
+        {
+          "id": "006-03",
+          "title": "سایر هزینه‌ها",
+          "source_description": "ثبت یکپارچه هزینه‌های متفرقه و جاری با انتخاب سرفصل هزینه، صندوق یا حساب بانکی، چک پرداختی، تاریخ، شرح و مدارک مستند؛ هر ثبت در دفترکل نیز سند متوازن دارد.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-03_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "سایر هزینه‌ها"
+        },
+        {
+          "id": "006-04",
+          "title": "عملیات چک",
+          "source_description": "دفتر جست‌وجو و مدیریت چک‌های دریافتی و پرداختی؛ شامل برگشت، وصول نقدی، خواباندن به حساب بانکی، تأیید دستی پاس‌شدن، اصلاح کنترل‌شده و مشاهده سوابق چک‌های برگشتی.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-04_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "عملیات چک"
+        },
+        {
+          "id": "006-06",
+          "title": "عملیات بانک",
+          "source_description": "ثبت انتقال داخلی بین حساب‌های بانکی تعریف‌شده یا ثبت انتقال بانکی انجام‌شده به اشخاص؛ با کنترل موجودی حساب مبدأ و ثبت سند متوازن در دفترکل.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-06_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "عملیات بانک"
+        },
+        {
+          "id": "006-07",
+          "title": "گردش مالی فاکتورها",
+          "source_description": "مشاهده زنجیره کامل مالی هر فاکتور، از ثبت اولیه تا دریافت‌ها، پرداخت‌ها، تخصیص پیش‌پرداخت، برگشت، اسناد تعدیلی و مانده تسویه؛ شامل فاکتورهای باز و تسویه‌شده.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-07_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گردش مالی فاکتورها"
+        },
+        {
+          "id": "006-08",
+          "title": "اسناد حسابداری",
+          "source_description": "ثبت و پیگیری اسناد تعدیلی و توضیح اختلافات مالی؛ هر سند با ردیف‌های بدهکار و بستانکار متوازن و اگه لازم شد متصل به فاکتور، طرف حساب یا محموله ثبت می‌شود. این بخش جایگزین دریافت یا پرداخت واقعی وجه نیست.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-08_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "اسناد حسابداری"
+        },
+        {
+          "id": "006-09",
+          "title": "دفتر حساب خریدار",
+          "source_description": "بررسی گردش و مانده حساب یک خریدار؛ بررسی گردش بدهکار و بستانکار، فاکتورهای فروش، دریافت‌ها، برگشت‌ها و مانده حساب خریدار.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-09_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "دفتر حساب خریدار"
+        },
+        {
+          "id": "006-10",
+          "title": "حساب صاحبان بار",
+          "source_description": "بررسی حساب و تعهدات مربوط به صاحبان محموله امانی؛ بررسی فروش محموله‌های امانی، سهم و حق‌العمل، عودت‌ها، پرداخت‌ها و مانده صاحب بار.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-10_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "حساب صاحبان بار"
+        },
+        {
+          "id": "006-11",
+          "title": "حساب تأمین‌کنندگان",
+          "source_description": "بررسی گردش فاکتورهای خرید و پرداخت‌های تأمین‌کننده؛ بررسی فاکتورهای خرید، برگشت از خرید، پرداخت‌ها و مانده حساب تأمین‌کننده.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-11_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "حساب تأمین‌کنندگان"
+        },
+        {
+          "id": "006-12",
+          "title": "مدیریت واسطه‌گر و پورسانت",
+          "source_description": "ثبت و پیگیری پورسانت واسطه‌گر؛ ثبت واسطه‌گر مرتبط با معامله، محاسبه تعهد پورسانت و پیگیری پرداخت آن در دفتر مستقل.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/006-12_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "مدیریت واسطه‌گر و پورسانت"
+        }
+      ]
+    },
+    {
+      "category": "مالیات",
+      "articles": [
+        {
+          "id": "007-01",
+          "title": "گزارش فصلی مالیات بر ارزش افزوده",
+          "source_description": "جمع‌بندی داخلی فاکتورهای قطعی خرید، فروش و اسناد برگشت در فصل شمسی؛ بدون اتصال یا ارسال به سامانه مؤدیان.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/007-01_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش فصلی مالیات بر ارزش افزوده"
+        },
+        {
+          "id": "007-02",
+          "title": "تنظیمات مالیاتی",
+          "source_description": "بررسی تنظیمات مالیات و ارزش افزوده در برنامه؛ تنظیم اطلاعات لازم برای محاسبات و گزارش‌های مالیاتی نرم‌افزار؛ تغییرات باید با مدارک کسب‌وکار سازگار باشد.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/007-02_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "تنظیمات مالیاتی"
+        }
+      ]
+    },
+    {
+      "category": "ارتباطات",
+      "articles": [
+        {
+          "id": "008-01",
+          "title": "تنظیمات پیام‌رسان بله",
+          "source_description": "تنظیم ربات داخلی اپراتورها و صف پیام‌های سازمانی.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/008-01_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "تنظیمات پیام‌رسان بله"
+        },
+        {
+          "id": "008-02",
+          "title": "صف پیام‌های خروجی",
+          "source_description": "مشاهده وضعیت پیام‌های منتظر ارسال یا ارسال ناموفق؛ مشاهده پیام‌های سازمانی آماده ارسال، وضعیت صف، تلاش ارسال و علت شکست احتمالی.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/008-02_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "صف پیام‌های خروجی"
+        },
+        {
+          "id": "008-03",
+          "title": "گزارش ارسال‌ها",
+          "source_description": "بررسی سابقه ارسال پیام‌های بله؛ مشاهده تاریخچه ارسال پیام‌ها، وضعیت موفق یا ناموفق و جزئیات نتیجه ارسال.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/008-03_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش ارسال‌ها"
+        }
+      ]
+    },
+    {
+      "category": "باشگاه مشتریان",
+      "articles": [
+        {
+          "id": "009-01",
+          "title": "نمای کلی باشگاه مشتریان",
+          "source_description": "مشاهده اعضا، امتیازها، هدف‌ها و هدایا؛ مشاهده وضعیت باشگاه، اعضا، امتیازها، هدف‌ها و هدایا بر اساس تنظیمات باشگاه.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/009-01_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "باشگاه مشتریان"
+        },
+        {
+          "id": "009-02",
+          "title": "رتبه‌بندی و عملکرد مشتریان",
+          "source_description": "گزارش فقط‌خواندنی رتبه‌بندی مشتریان بر اساس فاکتورهای قطعی، برگشت از فروش، فروش خالص و تاریخ آخرین خرید؛ با فیلتر نام/تاریخ، چاپ و اکسل.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/009-02_customer_ranking.txt",
+          "reference_version": "0.17.323",
+          "target_page": "رتبه‌بندی و عملکرد مشتریان"
+        }
+      ]
+    },
+    {
+      "category": "گزارش‌ها",
+      "articles": [
+        {
+          "id": "010-01",
+          "title": "گزارش محموله‌ها و صاحبان بار",
+          "source_description": "فهرست ردیف‌به‌ردیف محموله‌های ثبت‌شده به تفکیک صاحب بار، انبار، کالا، علامت بار، وضعیت و مقدار تحویلی؛ با فیلتر، چاپ و اکسل.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-01_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش محموله‌ها و صاحبان بار"
+        },
+        {
+          "id": "010-02",
+          "title": "گزارش موجودی انبار",
+          "source_description": "خروجی موجودی امانی، خریداری‌شده و تجمیعی از صفحه عملیاتی موجودی انبار.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-02_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش موجودی انبار"
+        },
+        {
+          "id": "010-03",
+          "title": "گزارش ورود و خروج کالا",
+          "source_description": "فهرست اسناد گردش و ورود و خروج موجودی از صفحه انبار.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-03_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش ورود و خروج کالا"
+        },
+        {
+          "id": "010-04",
+          "title": "گزارش خرید و فروش",
+          "source_description": "گزارش ردیفی فاکتورهای خرید و فروش؛ همراه با جست‌وجو، فیلتر نوع عملیات و وضعیت، بازه تاریخ شمسی، مقدار، قیمت، تخفیف، مالیات، مبلغ سند، چاپ و اکسل. مبلغ نهایی فاکتور در هر ردیف کالا تکرار می‌شود و جمع مبالغ از اسناد یکتا محاسبه می‌شود.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-04_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش خرید و فروش"
+        },
+        {
+          "id": "010-05",
+          "title": "گزارش عودت‌ها",
+          "source_description": "گزارش ردیف‌به‌ردیف عودت بار امانی، برگشت از خرید و برگشت از فروش؛ همراه با سند مرجع، علت، مقدار و وضعیت.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-05_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش عودت‌ها"
+        },
+        {
+          "id": "010-06",
+          "title": "گزارش حواله‌های تحویل",
+          "source_description": "گزارش حواله‌های قطعی تحویل به تفکیک مشتری، فاکتور، تحویل‌گیرنده، انبار، کالا و مقدار تحویل‌شده.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-06_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش حواله‌های تحویل"
+        },
+        {
+          "id": "010-07",
+          "title": "گزارش گردش کالا",
+          "source_description": "کارت گردش کالای انتخاب‌شده در صفحه موجودی انبار.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-07_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش گردش کالا"
+        },
+        {
+          "id": "010-08",
+          "title": "گزارش صورتحساب اشخاص",
+          "source_description": "صورتحساب یکپارچه اشخاص؛ در نسخه فعلی گزارش مستقل ندارد.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-08_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": ""
+        },
+        {
+          "id": "010-09",
+          "title": "گزارش اسناد دریافتی و پرداختی",
+          "source_description": "گزارش یکپارچه چک‌های دریافتی و پرداختی با فیلتر نوع و وضعیت، چاپ و مشاهده سوابق و منشأ سند.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-09_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش اسناد دریافتی و پرداختی"
+        },
+        {
+          "id": "010-10",
+          "title": "گزارش تراز سود و زیان",
+          "source_description": "گزارش محاسبه‌شده سود و زیان؛ در نسخه فعلی خروجی مستقل تأییدشده ندارد.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-10_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": ""
+        },
+        {
+          "id": "010-11",
+          "title": "گزارش تراز کل",
+          "source_description": "گزارش تراز کل حساب‌ها؛ در نسخه فعلی صفحه چاپ و گزارش مستقل آماده نیست.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-11_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": ""
+        },
+        {
+          "id": "010-12",
+          "title": "گزارش گردش صندوق و حساب‌های بانکی",
+          "source_description": "گردش ورودی و خروجی هر صندوق و حساب بانکی بر اساس اسناد قطعی دفترکل؛ همراه با مانده ابتدای دوره، مانده پس از هر عملیات و مانده پایان دوره.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-12_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "گزارش گردش صندوق و حساب‌های بانکی"
+        },
+        {
+          "id": "010-13",
+          "title": "دفتر حق‌العمل و عملکرد صاحبان بار",
+          "source_description": "دفتر ثبت‌شده و قابل‌ردیابی فروش هر محموله امانی؛ شامل صاحب بار، علامت بار، شماره محموله، فاکتور، مشتری، مقدار فروش، مانده موجودی، قیمت فروش، حق‌العمل و طلب صاحب بار. این دفتر تعهدات محاسبه‌شده را نشان می‌دهد و جایگزین ثبت پرداخت و تسویه در امور مالی نیست.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/010-13_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "دفتر حق‌العمل و عملکرد صاحبان بار"
+        }
+      ]
+    },
+    {
+      "category": "تنظیمات",
+      "articles": [
+        {
+          "id": "011-01",
+          "title": "مدیریت مجوزها",
+          "source_description": "مشاهده و فعال‌سازی مجوز رسم کاسبی؛ مشاهده وضعیت مجوز، نوع مجوز، شناسه و امکانات فعال و اجرای درخواست فعال‌سازی یا بارگذاری مجوز صادرشده.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-01_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "مدیریت مجوزها"
+        },
+        {
+          "id": "011-02",
+          "title": "درباره نرم‌افزار",
+          "source_description": "مشاهده نسخه، مجوز و اطلاعات پشتیبانی؛ نمایش نام و نسخه رسم کاسبی، وضعیت مجوز، اطلاعات پشتیبانی و راه‌های ارتباط با گروه تجاری الماس.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-02_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "درباره برنامه"
+        },
+        {
+          "id": "011-03",
+          "title": "کاربران و سطح دسترسی",
+          "source_description": "مدیریت حساب کاربران و نقش‌ها؛ ساخت و مدیریت حساب‌های ورود، فعال یا غیرفعال‌کردن کاربران و تعیین نقش و سطح دسترسی هر کاربر.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-03_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "کاربران و سطح دسترسی"
+        },
+        {
+          "id": "011-04",
+          "title": "خدمات تأیید شماره و احراز هویت",
+          "source_description": "تنظیم سرویس‌های بیرونی تأیید شماره/هویت؛ تنظیم سرویس‌های مجاز تأیید شماره و استعلام‌های هویتی که به دسترسی و اعتبار سرویس بیرونی نیاز دارند.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-04_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "خدمات تأیید شماره و احراز هویت"
+        },
+        {
+          "id": "011-05",
+          "title": "تنظیمات نشست",
+          "source_description": "تنظیم شخصی قفل خودکار نشست برای حساب کاربری فعلی؛ انتخاب بازه ۱ تا ۱۲۰ دقیقه و درخواست مجدد رمز عبور پس از عدم فعالیت.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-05_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "تنظیمات نشست"
+        },
+        {
+          "id": "011-06",
+          "title": "پشتیبان‌گیری",
+          "source_description": "تهیه و بررسی نسخهٔ پشتیبان، بازیابی اطلاعات و مدارک، و انتخاب مسیر دلخواه ذخیره‌سازی.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-06_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "پشتیبان‌گیری"
+        },
+        {
+          "id": "011-07",
+          "title": "ورود گروهی اطلاعات",
+          "source_description": "دریافت قالب اکسل، بررسی ردیف‌ها و ثبت گروهی اشخاص، طرف‌حساب‌ها و کالاها.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-07_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "ورود گروهی اطلاعات"
+        },
+        {
+          "id": "011-08",
+          "title": "تنظیمات چاپ",
+          "source_description": "انتخاب دائمی اندازه کاغذ، جهت صفحه، حاشیه‌ها و اجزای سربرگ و پانوشت برای همه اسناد چاپی.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-08_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "تنظیمات چاپ"
+        },
+        {
+          "id": "011-09",
+          "title": "مدیریت داشبورد",
+          "source_description": "انتخاب شخصی کارت‌ها، نمودارها، هشدارها، فعالیت‌ها، محموله‌ها و میانبرهایی که در صفحه اصلی نمایش داده می‌شوند.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-09_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "مدیریت داشبورد"
+        },
+        {
+          "id": "011-10",
+          "title": "پوسته ظاهری",
+          "source_description": "انتخاب رنگ و ظاهر برنامه؛ انتخاب پوسته رنگی برنامه از گزینه‌های موجود، بدون تغییر اطلاعات مالی یا اسناد.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-10_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "پوسته ظاهری"
+        },
+        {
+          "id": "011-11",
+          "title": "تنظیم فونت و اندازه نوشته",
+          "source_description": "تنظیم خوانایی فونت رابط کاربری؛ انتخاب اندازه و تنظیمات نوشته برای خوانایی بهتر رابط برنامه.",
+          "publication_status": "needs_version_check",
+          "verified_on_version": null,
+          "content_file": "articles/011-11_guide.txt",
+          "reference_version": "0.17.323",
+          "target_page": "تنظیم فونت و اندازه نوشته"
+        }
+      ]
+    }
+  ],
+  "excluded_articles": [
+    "رتبه‌بندی و عملکرد مشتریان"
+  ]
+}
