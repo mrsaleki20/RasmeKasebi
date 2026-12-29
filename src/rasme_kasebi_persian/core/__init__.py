@@ -1,0 +1,1 @@
+"""Persian edition core utilities."""
