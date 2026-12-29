@@ -1,0 +1,8 @@
+# Run from the repository root with CPython 3.8.
+# This profile is for isolated Windows testing, including the legacy Win7 target.
+# cryptography 42.0.7 restored prebuilt-wheel compatibility with Windows 7,
+# but upstream explicitly does not test Windows 7; actual-device validation remains required.
+-e .[qt5]
+cryptography==42.0.7
+pypdf==5.4.0
+PyPDF2==3.0.1

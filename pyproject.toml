@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==68.2.2", "wheel==0.43.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rasme-kasebi-persian"
+version = "0.17.323"
+description = "Persian Tkinter edition and reusable ALMAS business core"
+requires-python = ">=3.8"
+license = {text = "Proprietary - ALMAS GROUP"}
+dependencies = ["reportlab>=3.6.13,<4", "arabic-reshaper>=3.0,<4", "python-bidi>=0.4.2,<0.5", "Pillow>=9.2,<10", "pypdf>=4.3,<6", "certifi>=2023.7.22"]
+
+[project.optional-dependencies]
+media = ["python-vlc>=3.0.21203"]
+qt5 = ["PySide2==5.15.2.1; python_version < '3.9'"]
+qt6 = ["PySide6>=6.8,<7; python_version >= '3.9'"]
+dev = ["pytest==8.3.5; python_version < '3.9'", "pytest>=8; python_version >= '3.9'"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+rasme_kasebi_persian = ["assets/fonts/*.txt", "assets/fonts/*.ttf", "assets/brand/*.png", "assets/brand/header/*.png", "assets/import_templates/*.xlsx", "assets/help_center/knowledge_base/*.json", "assets/help_center/knowledge_base/articles/*.txt"]
+rasme_shared_core = ["safir_ca_bundle.pem"]
